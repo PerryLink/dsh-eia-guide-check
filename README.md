@@ -7,13 +7,13 @@
 
 # dsh-eia-guide-check
 
-当前版本 `0.2.14`。
+当前版本 `0.2.15`。
 
 **核对环评导则适用性核对表的可追溯性——输出「哪一行、哪一栏、差什么」的清单，结论留给审核人。**
 
 面向 DeepSeek Harness 的数据型核查插件：读取一份环评导则适用性核对表（项目表头加每条评价要素一行），按随包的版本化规则包（EG-001..EG-007）逐条核对，只列材料内部能指认的差异，不判合规、不认定责任。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.1`（2026-11-22）。
+最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
