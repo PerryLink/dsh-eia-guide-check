@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-eia-guide-check/main/docs/assets/dsh-eia-guide-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-eia-guide-check/main/docs/assets/dsh-eia-guide-check-hero-en-light.webp" width="100%" alt="dsh-eia-guide-check: la columna izquierda lleva el nombre del plugin, dos líneas de valor y la nota de que solo lee la hoja y no dicta cumplimiento; a la derecha están los niveles de evidencia del paquete de reglas incluido — direct: 0 reglas (no hay ningún texto literal en el paquete; cada excerpt lo indica), derived-from-principle: 6 reglas (EG-001, EG-002, EG-004, EG-005, EG-006, EG-007, techo warn), institutional-configuration: 1 regla (EG-003, techo info, con values: [] de fábrica, por lo que va a skipped); el pie muestra la ejecución de ejemplo: issues[] 1 (warn) y skipped[] 1.">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-eia-guide-check/main/docs/assets/dsh-eia-guide-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de la herramienta dsh-eia-guide-check: la llamada eia_guide_check expandida en la interfaz web de DeepSeek Harness, con sus argumentos de entrada y el informe de salida">
 </picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): representación de la interfaz web del resultado de <code>eia_guide_check</code> — la ruta del material como entrada y el informe Markdown real de la herramienta como salida. La sesión es un fixture construido a partir de la salida real y cargado por el host, no un mockup.</sub>
 
 # dsh-eia-guide-check
 
@@ -336,7 +337,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"eia_guide_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
 
-La entrada del ejemplo está en `samples/quickstart/input/`, la salida esperada en `samples/quickstart/expected/result.json` y una captura en `docs/assets/quickstart.png`. Las imágenes del README se generan programáticamente con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow) y se pueden reejecutar sin riesgo; el diagrama de flujo de una sola piel y las imágenes de demostración antiguas permanecen en `docs/assets/` para enlaces externos, mientras que los README solo referencian el nuevo par claro/oscuro.
+La entrada del ejemplo está en `samples/quickstart/input/`, la salida esperada en `samples/quickstart/expected/result.json` y una captura en `docs/assets/quickstart.png`. El diagrama de estructura y los banners hero programáticos se siguen generando con [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Python + Pillow; se pueden volver a ejecutar: `python scripts/gen-readme-assets.py`); el **hero del README es ahora una captura real**, `docs/assets/dsh-eia-guide-check-tool-card-2026-12-13.png`, tomada con Playwright después de que la interfaz web de DSH v0.3.0-rc.1 renderizara una sesión fixture con la salida real de la herramienta creada por la tubería de `00-live/fleet-2026-12-13/assets/toolview-capture/` en un `DSH_HOME` aislado (2026-12-13). Los banners hero antiguos generados, el diagrama de flujo de una sola piel y las imágenes de demostración permanecen en `docs/assets/` para enlaces externos.
 
 Topics: `deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `eia`, `guide`
 

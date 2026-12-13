@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-eia-guide-check/main/docs/assets/dsh-eia-guide-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-eia-guide-check/main/docs/assets/dsh-eia-guide-check-hero-zh-light.webp" width="100%" alt="dsh-eia-guide-check 配图：左列是插件名、两行价值句与「只读核对表、不判合规、结论留给审核人」的说明；右侧是随包规则包的证据分级——direct 一档 0 条（本包没有逐字条文，excerpt 如实写明），derived-from-principle 六条（EG-001、EG-002、EG-004、EG-005、EG-006、EG-007，严重级上限 warn），institutional-configuration 一条（EG-003，上限 info，出厂 values 为空即 skipped）；页脚是示例运行的 issues[] 1 条（warn）与 skipped[] 1 条。">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-eia-guide-check/main/docs/assets/dsh-eia-guide-check-tool-card-2026-12-13.png" width="100%" alt="dsh-eia-guide-check 真实工具结果卡片：DeepSeek Harness Web UI 中 eia_guide_check 工具调用展开后的输入参数与输出核对报告">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>eia_guide_check</code> 工具结果的真实渲染——输入为材料文件路径，输出为工具真实返回的 Markdown 核对报告。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-eia-guide-check
 
-当前版本 `0.2.20`。
+当前版本 `0.2.21`。
 
 **核对环评导则适用性核对表的可追溯性——输出「哪一行、哪一栏、差什么」的清单，结论留给审核人。**
 
@@ -338,7 +339,7 @@ node samples/quickstart/run.mjs --json
 # => {"tool":"eia_guide_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
 
-样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow），可重复执行；旧的单版流程图与演示图保留在 `docs/assets/` 供外链使用，README 只引用新生成的深浅双版。
+样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。结构图与程序化 hero 横幅仍由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Python + Pillow，可重复执行：`python scripts/gen-readme-assets.py`）；**README 的 hero 已换成真实截图** `docs/assets/dsh-eia-guide-check-tool-card-2026-12-13.png`——由 `00-live/fleet-2026-12-13/assets/toolview-capture/` 的管线在隔离 `DSH_HOME` 中构造真实工具输出会话，再由 DSH v0.3.0-rc.1 Web UI 渲染并 Playwright 截图（2026-12-13）。程序生成的旧 hero 横幅、单版流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 Topics：`deepseek-harness`, `dsh`, `dsh-plugin`, `cordis`, `eia`, `guide`
 

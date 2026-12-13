@@ -16,5 +16,47 @@
     "gifSeconds": 4
   },
   "illustrative": true,
-  "illustrativeNote": "Images are illustrative mockups rendered from real command output, not screenshots."
+  "illustrativeNote": "Images under docs/assets labelled illustrative are mockups rendered from real command output. The hero image is now a REAL tool-result-card screenshot captured by the toolview pipeline (00-live/fleet-2026-12-13/assets/toolview-capture/README.md): a fixture session built from the tool's real output, rendered by the live DSH v0.3.0-rc.1 Web UI and captured with Playwright.",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-eia-guide-check-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T11:45:15.603Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-eia-guide-20261213",
+      "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-c/toolview-eia-guide-20261213/session.v4.jsonl",
+      "tool": "eia_guide_check",
+      "spec_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-c/spec-dsh-eia-guide-check.json",
+      "session_builder": "make-session.mjs (validate via shipped v4 reader restoreReleasedV4Artifact, then write session.v4.jsonl under an isolated DSH_HOME)",
+      "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-c/scripts/capture-real-v2.mjs <token-url-file> toolview-eia-guide-20261213 eia_guide_check docs/assets/dsh-eia-guide-check-tool-card-2026-12-13.png capture-facts.json",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "selectors": {
+        "tool_card": "[data-tool=\"eia_guide_check\"]",
+        "card_state_ok": "[data-tool=\"eia_guide_check\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"tools\"]",
+        "expand_card": "[data-tool=\"eia_guide_check\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"eia_guide_check\"] card",
+        "card data-state == \"ok\" (data-variant \"others\")",
+        "card innerText contains \"eia_guide_check\" and the absolute sample path",
+        "output section is the tool's real render() text, starting with \"# dsh-eia-guide-check 检查结果\"",
+        "output contains \"统计：错误 0 · 提示 1 · 参考 0\"",
+        "output contains \"## 差异明细\" and \"### warn（1 条）\"",
+        "output contains \"`EG-001` [第1行 · 字段 guideName] 第 1 行 guideName、guideCode 都为空\"",
+        "output contains \"`EG-003`：规则库未配置 values\"",
+        "zero page errors; viewport 1440x900"
+      ],
+      "image_sha256": "8989d796ae8e483c26b6ef34a52c2dc7f82147dc49ea3639504d9b7cce8bbabf",
+      "image_bytes": 112844,
+      "alt": "dsh-eia-guide-check real tool-result card: the eia_guide_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report",
+      "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the eia_guide_check tool result from a fixture session built with the tool's real output (33-test checker; 1 warn, 1 skipped). Not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-eia-guide-check-tool-card-2026-12-13.png"
 }
