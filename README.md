@@ -7,7 +7,7 @@
 
 # dsh-eia-guide-check
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **核对环评导则适用性核对表的可追溯性——输出「哪一行、哪一栏、差什么」的清单，结论留给审核人。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-eia-guide-check
 
 ## 它是什么
 
-![dsh-eia-guide-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-eia-guide-check/main/docs/assets/dsh-eia-guide-check-demo.gif)
+![dsh-eia-guide-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-eia-guide-check/main/docs/assets/dsh-eia-guide-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-eia-guide-check` 读取一份环境影响评价的导则适用性核对表——项目表头，加上每条评价要素一行——并核对这份核对表自身是否可追溯：每条要素是否指明适用导则（名称或编号至少一项）、导则编号是否写成通用形式、导则状态是否取自你配置的取值、是否填写了评价方法或执行标准、要素是否重复登记、表头是否声明项目与环评文件类型、执行标准栏是否残留未替换的模板占位符。
 
