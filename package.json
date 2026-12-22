@@ -1,7 +1,7 @@
 {
   "name": "dsh-eia-guide-check",
   "version": "0.2.25",
-  "description": "环评导则适用性核对（按要素、导则名称与执行标准核对台账自洽，仅提示差异，不作出定性结论）",
+  "description": "环评导则适用性核对插件：按评价要素、导则名称与编号、评价方法及执行标准核对台账可追溯性并定位逐行差异。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "samples",
     "TROUBLESHOOTING.md",
