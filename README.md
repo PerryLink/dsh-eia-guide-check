@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -60,6 +60,11 @@ node samples/quickstart/run.mjs --json
 请用 eia_guide_check 核对 samples/quickstart/input/EG-001-unsafe.json 这份环评导则适用性核对表。
 ```
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **7 条数据驱动规则（`EG-001`–`EG-007`）**：核对每条评价要素是否指明适用导则、导则编号是否符合 `HJ 数字—四位年份` 形式、导则状态是否落入机构取值清单（`EG-003`）、评价方法或执行标准填写情况、评价要素是否重复、表头项目与环评文件类型是否齐备以及执行标准栏是否残留占位符。
@@ -109,7 +114,7 @@ node samples/quickstart/run.mjs --json
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
 - **参考标准**：《环境影响评价技术导则》系列、《环境影响评价技术导则 总纲》（HJ 2.1）、《建设项目环境影响评价分类管理名录》
 
