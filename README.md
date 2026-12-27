@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -115,7 +115,7 @@ node samples/quickstart/run.mjs --json
 ## 兼容性
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
+- **Node.js**：`>=24.9.0 <25 || >=26.13.1`（纯 ESM 模块）
 - **参考标准**：《环境影响评价技术导则》系列、《环境影响评价技术导则 总纲》（HJ 2.1）、《建设项目环境影响评价分类管理名录》
 
 ## 扩展与进阶
